@@ -64,11 +64,6 @@
   ],
   "tickets": [
     {
-      "name": "前方チケット",
-      "price": 7500,
-      "buyUrl": "#purchase"
-    },
-    {
       "name": "一般チケット",
       "price": 3500,
       "buyUrl": "#purchase"
